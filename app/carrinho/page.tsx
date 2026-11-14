@@ -18,6 +18,7 @@ import {
   MessageCircle,
 } from "lucide-react";
 import { useCart } from "@/components/providers/CartContext";
+import { FreeShippingNotice } from "@/components/product/FreeShippingNotice";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { toast } from "sonner";
@@ -292,6 +293,7 @@ export default function CarrinhoPage() {
           <div className="lg:col-span-4">
             <div className="sticky top-24 space-y-5 rounded-2xl bg-card p-6 shadow-xl shadow-slate-900/10 dark:shadow-black/30">
               <h2 className="font-extrabold text-base text-foreground">Resumo do Pedido</h2>
+              <FreeShippingNotice subtotal={subtotal} />
 
               <div className="space-y-3 text-xs divide-y divide-border/60">
                 <div className="flex justify-between py-1.5">
