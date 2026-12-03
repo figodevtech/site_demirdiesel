@@ -173,12 +173,10 @@ export default async function Footer() {
                   <span>{siteConfig.phoneDisplay || siteConfig.phone}</span>
                 </li>
               )}
-              {siteConfig.email && (
                 <li className="flex items-center gap-2.5">
                   <Mail className="w-4 h-4 text-primary shrink-0" />
-                  <span>{siteConfig.email}</span>
+                  <a href="mailto:autoeletricademir24h@hotmail.com">autoeletricademir24h@hotmail.com</a>
                 </li>
-              )}
             </ul>
           </div>
         </div>
